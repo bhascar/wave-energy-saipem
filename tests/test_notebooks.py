@@ -52,3 +52,11 @@ def test_sector_ids_and_gold_standard():
     assert ids.docdb_family_id.is_unique and len(ids) == 9170
     gold = pd.read_csv(ROOT / "data" / "PATSTAT_500_label_datav4.csv")
     assert {"Group", "comp"} <= set(gold.columns) and gold.comp.notna().all()
+
+
+def test_sector_file_matches_id_list():
+    sector = pd.read_csv(ROOT / "data" / "wave_energy_families_final.csv")
+    ids = pd.read_csv(ROOT / "data" / "wave_energy_family_ids.csv")
+    assert {"docdb_family_id", "family_year", "appln_auth", "in_wave_energy"} <= set(sector.columns)
+    assert set(sector.docdb_family_id) == set(ids.docdb_family_id) and sector.in_wave_energy.all()
+    assert sector.family_year.between(2000, 2022).all()

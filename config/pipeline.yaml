@@ -1,7 +1,7 @@
 # The pipeline in one place: what each step reads and writes, and the settings that matter.
 # The live values sit in the "Config" cell of each notebook (marked DESIGN there);
 # tests/test_notebooks.py checks that the names listed here still exist in the notebooks.
-sector_file: data/wave_energy_families_final.csv     # 9,170 families; the IDs are in data/wave_energy_family_ids.csv
+sector_file: data/wave_energy_families_final.csv     # 9,170 families, slim copy (4 columns); the IDs alone are in data/wave_energy_family_ids.csv
 gold_standard_file: data/PATSTAT_500_label_datav4.csv
 steps:
   step2:

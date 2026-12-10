@@ -20,7 +20,7 @@ Step 1 (defining the sector) produced the list of **9,170 DOCDB families** in `d
 
 ## How to run
 
-1. Open the repository in TIP. Put `wave_energy_families_final.csv` (Step 1 output, not committed) in `data/`; see `data/README.md`.
+1. Open the repository in TIP. The sector list `data/wave_energy_families_final.csv` and the gold standard are already in `data/`; see `data/README.md`.
 2. Run the notebooks in the order 2, 3, 4, 5. Each one prints a summary at the end. Paths are relative to the repository root (the first cell of each notebook switches to it); `outputs/stepN/` is created if missing.
 3. Re-run everything from Step 2 if the family list or the name harmonisation changes: the later steps depend on `applicant_links.csv`.
 
@@ -34,7 +34,7 @@ The unit is the DOCDB family; only patents of invention count. Applicant names a
 
 ```
 config/pipeline.yaml     inputs, outputs and the settings that matter, per step
-data/                    sector ID list and gold standard (small); bulk data is not committed
+data/                    sector list (slim, 9,170 families), ID list and gold standard; the full Step 1 file is not committed
 notebooks/               one notebook per step; the PATSTAT queries are in their marked cells
 outputs/                 tables and figures written by the notebooks
 tests/                   checks that run without PATSTAT

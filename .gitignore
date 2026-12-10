@@ -1,5 +1,6 @@
 # bulk data and anything with credentials stay out of the repo
-data/wave_energy_families_final.csv
+# (the full Step 1 file with titles and abstracts, if you keep a copy here)
+data/*_full.csv
 *.parquet
 *.pkl
 .env
