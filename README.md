@@ -34,7 +34,7 @@ The unit is the DOCDB family; only patents of invention count. Applicant names a
 
 ```
 config/pipeline.yaml     inputs, outputs and the settings that matter, per step
-data/                    sector list (slim, 9,170 families), ID list and gold standard; the full Step 1 file is not committed
+data/                    Step 1 sector list (9,170 families), ID list and gold standard
 notebooks/               one notebook per step; the PATSTAT queries are in their marked cells
 outputs/                 tables and figures written by the notebooks
 tests/                   checks that run without PATSTAT
