@@ -1,0 +1,9 @@
+# bulk data and anything with credentials stay out of the repo
+data/wave_energy_families_final.csv
+*.parquet
+*.pkl
+.env
+*.token
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

@@ -1,0 +1,14 @@
+# Runs inside EPO TIP (Jupyter), where the PATSTAT client `epo.tipdata` is preinstalled
+# (it is not on PyPI). The packages below are what the notebooks import.
+numpy
+pandas>=2.0
+scipy
+scikit-learn
+xgboost
+matplotlib
+sqlalchemy
+cleanco
+ipython
+# tests (run locally, no PATSTAT needed)
+nbformat
+pytest

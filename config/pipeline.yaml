@@ -1,0 +1,26 @@
+# The pipeline in one place: what each step reads and writes, and the settings that matter.
+# The live values sit in the "Config" cell of each notebook (marked DESIGN there);
+# tests/test_notebooks.py checks that the names listed here still exist in the notebooks.
+sector_file: data/wave_energy_families_final.csv     # 9,170 families; the IDs are in data/wave_energy_family_ids.csv
+gold_standard_file: data/PATSTAT_500_label_datav4.csv
+steps:
+  step2:
+    notebook: notebooks/step2_competitive_landscape.ipynb
+    reads: [sector_file, gold_standard_file]
+    writes: [outputs/step2/applicant_links.csv]
+    config_names: [SECTOR_FILE, GOLD_STANDARD_FILE]
+  step3:
+    notebook: notebooks/step3_present_score.ipynb
+    reads: [sector_file, outputs/step2/applicant_links.csv]
+    writes: [outputs/step3/present_scores.csv]
+    config_names: [SECTOR_FILE, MIN_FAMILIES]
+  step4:
+    notebook: notebooks/step4_future_score.ipynb
+    reads: [sector_file, outputs/step2/applicant_links.csv, outputs/step3/present_scores.csv]
+    writes: [outputs/step4/future_scores.csv, outputs/step4/top_newest_families.csv]
+    config_names: [SECTOR_FILE, RATIO_CAP]
+  step5:
+    notebook: notebooks/step5_magic_quadrant.ipynb
+    reads: [outputs/step3/present_scores.csv, outputs/step4/future_scores.csv]
+    writes: [outputs/step5/quadrant.csv, outputs/step5/shortlist.csv, outputs/step5/quadrant_sensitivity.csv, outputs/step5/quadrant.png]
+    config_names: [SPLIT, MIN_NEWEST, PRESENT_IMPUTED_MAX, BULK_MIN_FAMILIES]
