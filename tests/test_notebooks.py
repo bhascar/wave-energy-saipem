@@ -60,3 +60,13 @@ def test_sector_file_matches_id_list():
     assert {"docdb_family_id", "family_year", "appln_auth", "in_wave_energy"} <= set(sector.columns)
     assert set(sector.docdb_family_id) == set(ids.docdb_family_id) and sector.in_wave_energy.all()
     assert sector.family_year.between(2000, 2022).all()
+
+
+def test_interface_between_steps_2_3_4():
+    """The columns that Steps 4-6 read from the certified outputs of Steps 2 and 3."""
+    links = pd.read_csv(ROOT / "outputs" / "step2" / "applicant_links.csv", nrows=1000)
+    assert {"family_id", "year", "applicant", "type", "ctry"} <= set(links.columns)
+    present = pd.read_csv(ROOT / "outputs" / "step3" / "present_scores.csv")
+    assert {"applicant", "present_score", "is_client", "families"} <= set(present.columns)
+    assert present.applicant.is_unique and present.present_score.notna().all()
+    assert any(c.startswith("imputed_") for c in present.columns)      # Step 5 flags a mostly imputed present score from these

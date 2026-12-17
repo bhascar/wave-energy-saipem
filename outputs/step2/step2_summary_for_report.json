@@ -1,0 +1,937 @@
+{
+  "n_families_canonical": 9170,
+  "n_families_with_applicant": 9082,
+  "n_unique_applicants": 6779,
+  "n_links": 12467,
+  "type_counts_links": {
+    "individual": 5978,
+    "firm": 2671,
+    "university": 2516,
+    "unknown": 888,
+    "government / non-profit": 414
+  },
+  "type_counts_unique_applicants": {
+    "individual": 4119,
+    "firm": 1333,
+    "unknown": 751,
+    "university": 447,
+    "government / non-profit": 129
+  },
+  "n_startups_flagged": 748,
+  "n_core_cpc_families": 6660,
+  "concentration_static": {
+    "all applicants": {
+      "firms": 6779.0,
+      "patents (sum over firms)": 12467.0,
+      "CV": 2.5403,
+      "CR4 (%)": 3.9544,
+      "CR8 (%)": 6.4651,
+      "HH": 0.0011,
+      "1/HH": 909.6426,
+      "Lotka L": -1.6364,
+      "Lotka p-value": 0.0,
+      "Gini": 0.4111
+    },
+    "firms only": {
+      "firms": 1333.0,
+      "patents (sum over firms)": 2671.0,
+      "CV": 1.999,
+      "CR4 (%)": 7.7873,
+      "CR8 (%)": 12.8042,
+      "HH": 0.0037,
+      "1/HH": 266.9701,
+      "Lotka L": -1.6176,
+      "Lotka p-value": 0.0,
+      "Gini": 0.4453
+    },
+    "firms only (fractional)": {
+      "firms": 1333.0,
+      "patents (sum over firms)": 2374.0,
+      "CV": 2.2023,
+      "CR4 (%)": 8.6984,
+      "CR8 (%)": 14.1568,
+      "HH": 0.0044,
+      "1/HH": 227.9997,
+      "Lotka L": NaN,
+      "Lotka p-value": NaN,
+      "Gini": 0.5079
+    },
+    "firms ex-CN": {
+      "firms": 969.0,
+      "patents (sum over firms)": 1968.0,
+      "CV": 1.9091,
+      "CR4 (%)": 8.9431,
+      "CR8 (%)": 14.9898,
+      "HH": 0.0048,
+      "1/HH": 208.7884,
+      "Lotka L": -1.6026,
+      "Lotka p-value": 0.0,
+      "Gini": 0.4469
+    },
+    "firms international": {
+      "firms": 739.0,
+      "patents (sum over firms)": 1341.0,
+      "CV": 1.6967,
+      "CR4 (%)": 9.9925,
+      "CR8 (%)": 15.7345,
+      "HH": 0.0052,
+      "1/HH": 190.7181,
+      "Lotka L": -1.6939,
+      "Lotka p-value": 0.0,
+      "Gini": 0.397
+    },
+    "universities only": {
+      "firms": 447.0,
+      "patents (sum over firms)": 2516.0,
+      "CV": 2.6854,
+      "CR4 (%)": 19.5946,
+      "CR8 (%)": 30.9618,
+      "HH": 0.0183,
+      "1/HH": 54.5448,
+      "Lotka L": -1.0616,
+      "Lotka p-value": 0.0,
+      "Gini": 0.703
+    }
+  },
+  "concentration_over_time_firms_global": [
+    {
+      "window": "2000-2002",
+      "scope": "Firms Global",
+      "applicants": 61,
+      "HH": 0.0284,
+      "1/HH": 35.2439,
+      "CR4 (%)": 23.5294,
+      "CR8 (%)": 32.9412
+    },
+    {
+      "window": "2003-2005",
+      "scope": "Firms Global",
+      "applicants": 107,
+      "HH": 0.0151,
+      "1/HH": 66.178,
+      "CR4 (%)": 15.3846,
+      "CR8 (%)": 22.3776
+    },
+    {
+      "window": "2006-2008",
+      "scope": "Firms Global",
+      "applicants": 235,
+      "HH": 0.0079,
+      "1/HH": 127.1478,
+      "CR4 (%)": 10.951,
+      "CR8 (%)": 16.4265
+    },
+    {
+      "window": "2009-2011",
+      "scope": "Firms Global",
+      "applicants": 308,
+      "HH": 0.0112,
+      "1/HH": 89.6655,
+      "CR4 (%)": 14.2285,
+      "CR8 (%)": 20.2405
+    },
+    {
+      "window": "2012-2014",
+      "scope": "Firms Global",
+      "applicants": 276,
+      "HH": 0.0163,
+      "1/HH": 61.282,
+      "CR4 (%)": 17.5889,
+      "CR8 (%)": 24.5059
+    },
+    {
+      "window": "2015-2017",
+      "scope": "Firms Global",
+      "applicants": 243,
+      "HH": 0.0094,
+      "1/HH": 106.0669,
+      "CR4 (%)": 12.8205,
+      "CR8 (%)": 20.7692
+    },
+    {
+      "window": "2018-2020",
+      "scope": "Firms Global",
+      "applicants": 269,
+      "HH": 0.0168,
+      "1/HH": 59.5546,
+      "CR4 (%)": 20.8068,
+      "CR8 (%)": 28.2378
+    },
+    {
+      "window": "2021-2022*",
+      "scope": "Firms Global",
+      "applicants": 154,
+      "HH": 0.0095,
+      "1/HH": 105.8,
+      "CR4 (%)": 10.0,
+      "CR8 (%)": 17.3913
+    }
+  ],
+  "concentration_over_time_firms_intl": [
+    {
+      "window": "2000-2002",
+      "scope": "Firms International",
+      "applicants": 42,
+      "HH": 0.0409,
+      "1/HH": 24.4286,
+      "CR4 (%)": 28.0702,
+      "CR8 (%)": 40.3509
+    },
+    {
+      "window": "2003-2005",
+      "scope": "Firms International",
+      "applicants": 90,
+      "HH": 0.019,
+      "1/HH": 52.5547,
+      "CR4 (%)": 18.3333,
+      "CR8 (%)": 26.6667
+    },
+    {
+      "window": "2006-2008",
+      "scope": "Firms International",
+      "applicants": 192,
+      "HH": 0.0081,
+      "1/HH": 123.9061,
+      "CR4 (%)": 10.3053,
+      "CR8 (%)": 16.0305
+    },
+    {
+      "window": "2009-2011",
+      "scope": "Firms International",
+      "applicants": 227,
+      "HH": 0.0108,
+      "1/HH": 92.7598,
+      "CR4 (%)": 13.6364,
+      "CR8 (%)": 20.303
+    },
+    {
+      "window": "2012-2014",
+      "scope": "Firms International",
+      "applicants": 139,
+      "HH": 0.0137,
+      "1/HH": 73.1954,
+      "CR4 (%)": 16.2562,
+      "CR8 (%)": 22.6601
+    },
+    {
+      "window": "2015-2017",
+      "scope": "Firms International",
+      "applicants": 118,
+      "HH": 0.0135,
+      "1/HH": 74.2722,
+      "CR4 (%)": 14.9068,
+      "CR8 (%)": 22.9814
+    },
+    {
+      "window": "2018-2020",
+      "scope": "Firms International",
+      "applicants": 85,
+      "HH": 0.0236,
+      "1/HH": 42.4492,
+      "CR4 (%)": 23.0159,
+      "CR8 (%)": 32.5397
+    },
+    {
+      "window": "2021-2022*",
+      "scope": "Firms International",
+      "applicants": 54,
+      "HH": 0.0283,
+      "1/HH": 35.3895,
+      "CR4 (%)": 23.1707,
+      "CR8 (%)": 35.3659
+    }
+  ],
+  "entry_exit_2014_2022": [
+    {
+      "year": 2014,
+      "active_applicants": 92,
+      "new_to_the_sector": 61,
+      "new_to_patenting": 28,
+      "leaving": 69.0,
+      "rate of disappearance (%)": 75.0,
+      "entrants' share of families (%)": 44.81,
+      "never-patented applicants' share of families (%)": 17.53,
+      "incumbents' share of families (%)": 55.19,
+      "left_censored": false
+    },
+    {
+      "year": 2015,
+      "active_applicants": 87,
+      "new_to_the_sector": 59,
+      "new_to_patenting": 23,
+      "leaving": 62.0,
+      "rate of disappearance (%)": 71.26,
+      "entrants' share of families (%)": 56.25,
+      "never-patented applicants' share of families (%)": 27.68,
+      "incumbents' share of families (%)": 43.75,
+      "left_censored": false
+    },
+    {
+      "year": 2016,
+      "active_applicants": 115,
+      "new_to_the_sector": 77,
+      "new_to_patenting": 42,
+      "leaving": 93.0,
+      "rate of disappearance (%)": 80.87,
+      "entrants' share of families (%)": 63.06,
+      "never-patented applicants' share of families (%)": 39.49,
+      "incumbents' share of families (%)": 36.94,
+      "left_censored": false
+    },
+    {
+      "year": 2017,
+      "active_applicants": 71,
+      "new_to_the_sector": 53,
+      "new_to_patenting": 28,
+      "leaving": 53.0,
+      "rate of disappearance (%)": 74.65,
+      "entrants' share of families (%)": 77.5,
+      "never-patented applicants' share of families (%)": 36.25,
+      "incumbents' share of families (%)": 22.5,
+      "left_censored": false
+    },
+    {
+      "year": 2018,
+      "active_applicants": 90,
+      "new_to_the_sector": 63,
+      "new_to_patenting": 34,
+      "leaving": 76.0,
+      "rate of disappearance (%)": 84.44,
+      "entrants' share of families (%)": 56.9,
+      "never-patented applicants' share of families (%)": 31.9,
+      "incumbents' share of families (%)": 43.1,
+      "left_censored": false
+    },
+    {
+      "year": 2019,
+      "active_applicants": 84,
+      "new_to_the_sector": 69,
+      "new_to_patenting": 30,
+      "leaving": NaN,
+      "rate of disappearance (%)": NaN,
+      "entrants' share of families (%)": 80.43,
+      "never-patented applicants' share of families (%)": 34.78,
+      "incumbents' share of families (%)": 19.57,
+      "left_censored": false
+    },
+    {
+      "year": 2020,
+      "active_applicants": 117,
+      "new_to_the_sector": 88,
+      "new_to_patenting": 31,
+      "leaving": NaN,
+      "rate of disappearance (%)": NaN,
+      "entrants' share of families (%)": 64.75,
+      "never-patented applicants' share of families (%)": 18.85,
+      "incumbents' share of families (%)": 35.25,
+      "left_censored": false
+    },
+    {
+      "year": 2021,
+      "active_applicants": 91,
+      "new_to_the_sector": 55,
+      "new_to_patenting": 5,
+      "leaving": NaN,
+      "rate of disappearance (%)": NaN,
+      "entrants' share of families (%)": 47.41,
+      "never-patented applicants' share of families (%)": 5.17,
+      "incumbents' share of families (%)": 52.59,
+      "left_censored": false
+    },
+    {
+      "year": 2022,
+      "active_applicants": 76,
+      "new_to_the_sector": 53,
+      "new_to_patenting": 3,
+      "leaving": NaN,
+      "rate of disappearance (%)": NaN,
+      "entrants' share of families (%)": 73.26,
+      "never-patented applicants' share of families (%)": 3.49,
+      "incumbents' share of families (%)": 26.74,
+      "left_censored": false
+    }
+  ],
+  "entry_exit_intl_2014_2022": [
+    {
+      "year": 2014,
+      "active_applicants": 43,
+      "new_to_the_sector": 28,
+      "new_to_patenting": 19,
+      "leaving": 31.0,
+      "rate of disappearance (%)": 72.09,
+      "entrants' share of families (%)": 59.18,
+      "never-patented applicants' share of families (%)": 36.73,
+      "incumbents' share of families (%)": 40.82,
+      "left_censored": false
+    },
+    {
+      "year": 2015,
+      "active_applicants": 43,
+      "new_to_the_sector": 29,
+      "new_to_patenting": 13,
+      "leaving": 34.0,
+      "rate of disappearance (%)": 79.07,
+      "entrants' share of families (%)": 56.25,
+      "never-patented applicants' share of families (%)": 33.33,
+      "incumbents' share of families (%)": 43.75,
+      "left_censored": false
+    },
+    {
+      "year": 2016,
+      "active_applicants": 53,
+      "new_to_the_sector": 33,
+      "new_to_patenting": 18,
+      "leaving": 37.0,
+      "rate of disappearance (%)": 69.81,
+      "entrants' share of families (%)": 55.56,
+      "never-patented applicants' share of families (%)": 31.48,
+      "incumbents' share of families (%)": 44.44,
+      "left_censored": false
+    },
+    {
+      "year": 2017,
+      "active_applicants": 36,
+      "new_to_the_sector": 22,
+      "new_to_patenting": 13,
+      "leaving": 25.0,
+      "rate of disappearance (%)": 69.44,
+      "entrants' share of families (%)": 63.89,
+      "never-patented applicants' share of families (%)": 33.33,
+      "incumbents' share of families (%)": 36.11,
+      "left_censored": false
+    },
+    {
+      "year": 2018,
+      "active_applicants": 29,
+      "new_to_the_sector": 17,
+      "new_to_patenting": 7,
+      "leaving": 21.0,
+      "rate of disappearance (%)": 72.41,
+      "entrants' share of families (%)": 46.51,
+      "never-patented applicants' share of families (%)": 16.28,
+      "incumbents' share of families (%)": 53.49,
+      "left_censored": false
+    },
+    {
+      "year": 2019,
+      "active_applicants": 37,
+      "new_to_the_sector": 25,
+      "new_to_patenting": 12,
+      "leaving": NaN,
+      "rate of disappearance (%)": NaN,
+      "entrants' share of families (%)": 61.54,
+      "never-patented applicants' share of families (%)": 33.33,
+      "incumbents' share of families (%)": 38.46,
+      "left_censored": false
+    },
+    {
+      "year": 2020,
+      "active_applicants": 31,
+      "new_to_the_sector": 17,
+      "new_to_patenting": 0,
+      "leaving": NaN,
+      "rate of disappearance (%)": NaN,
+      "entrants' share of families (%)": 44.44,
+      "never-patented applicants' share of families (%)": 0.0,
+      "incumbents' share of families (%)": 55.56,
+      "left_censored": false
+    },
+    {
+      "year": 2021,
+      "active_applicants": 34,
+      "new_to_the_sector": 18,
+      "new_to_patenting": 0,
+      "leaving": NaN,
+      "rate of disappearance (%)": NaN,
+      "entrants' share of families (%)": 40.0,
+      "never-patented applicants' share of families (%)": 0.0,
+      "incumbents' share of families (%)": 60.0,
+      "left_censored": false
+    },
+    {
+      "year": 2022,
+      "active_applicants": 29,
+      "new_to_the_sector": 14,
+      "new_to_patenting": 0,
+      "leaving": NaN,
+      "rate of disappearance (%)": NaN,
+      "entrants' share of families (%)": 44.44,
+      "never-patented applicants' share of families (%)": 0.0,
+      "incumbents' share of families (%)": 55.56,
+      "left_censored": false
+    }
+  ],
+  "subfields_2a_global": {
+    "Prime Mover (F03B13/14-24)": {
+      "total_2000_2022": 4925.87,
+      "share_total (%)": 76.68,
+      "families 2013-2017": 1295.58,
+      "families 2018-2022": 1931.37,
+      "growth (%)": 49.07,
+      "cagr_5yr (%)": 8.31
+    },
+    "Structures, Mooring & Coastal (B63B/E02B)": {
+      "total_2000_2022": 486.03,
+      "share_total (%)": 7.57,
+      "families 2013-2017": 119.5,
+      "families 2018-2022": 199.12,
+      "growth (%)": 66.62,
+      "cagr_5yr (%)": 10.75
+    },
+    "Electrical PTO (H02K)": {
+      "total_2000_2022": 336.7,
+      "share_total (%)": 5.24,
+      "families 2013-2017": 100.08,
+      "families 2018-2022": 177.87,
+      "growth (%)": 77.72,
+      "cagr_5yr (%)": 12.19
+    },
+    "Hybrid Wind-Wave (F03D)": {
+      "total_2000_2022": 325.37,
+      "share_total (%)": 5.06,
+      "families 2013-2017": 81.75,
+      "families 2018-2022": 145.03,
+      "growth (%)": 77.41,
+      "cagr_5yr (%)": 12.15
+    },
+    "Control & Regulation (F03B15/H02P9)": {
+      "total_2000_2022": 201.5,
+      "share_total (%)": 3.14,
+      "families 2013-2017": 59.67,
+      "families 2018-2022": 94.17,
+      "growth (%)": 57.82,
+      "cagr_5yr (%)": 9.56
+    },
+    "TENG / Piezo Micro-Harvesting [Noise] (H02N1-2)": {
+      "total_2000_2022": 148.53,
+      "share_total (%)": 2.31,
+      "families 2013-2017": 33.42,
+      "families 2018-2022": 93.45,
+      "growth (%)": 179.65,
+      "cagr_5yr (%)": 22.84
+    }
+  },
+  "subfields_2a_intl": {
+    "Prime Mover (F03B13/14-24)": {
+      "total_2000_2022": 1920.7,
+      "share_total (%)": 77.29,
+      "families 2013-2017": 450.17,
+      "families 2018-2022": 407.03,
+      "growth (%)": -9.58,
+      "cagr_5yr (%)": -1.99
+    },
+    "Structures, Mooring & Coastal (B63B/E02B)": {
+      "total_2000_2022": 206.03,
+      "share_total (%)": 8.29,
+      "families 2013-2017": 57.33,
+      "families 2018-2022": 60.37,
+      "growth (%)": 5.29,
+      "cagr_5yr (%)": 1.04
+    },
+    "Hybrid Wind-Wave (F03D)": {
+      "total_2000_2022": 125.7,
+      "share_total (%)": 5.06,
+      "families 2013-2017": 32.75,
+      "families 2018-2022": 28.45,
+      "growth (%)": -13.13,
+      "cagr_5yr (%)": -2.78
+    },
+    "Electrical PTO (H02K)": {
+      "total_2000_2022": 115.78,
+      "share_total (%)": 4.66,
+      "families 2013-2017": 40.5,
+      "families 2018-2022": 36.95,
+      "growth (%)": -8.77,
+      "cagr_5yr (%)": -1.82
+    },
+    "Control & Regulation (F03B15/H02P9)": {
+      "total_2000_2022": 86.67,
+      "share_total (%)": 3.49,
+      "families 2013-2017": 26.83,
+      "families 2018-2022": 21.0,
+      "growth (%)": -21.74,
+      "cagr_5yr (%)": -4.78
+    },
+    "TENG / Piezo Micro-Harvesting [Noise] (H02N1-2)": {
+      "total_2000_2022": 30.12,
+      "share_total (%)": 1.21,
+      "families 2013-2017": 9.42,
+      "families 2018-2022": 6.2,
+      "growth (%)": -34.16,
+      "cagr_5yr (%)": -8.02
+    }
+  },
+  "subfields_2b_global": {
+    "Constrained Oscillating Bodies (13/18)": {
+      "total_2000_2022": 2491.0,
+      "share_total (%)": 40.64,
+      "families 2013-2017": 622.33,
+      "families 2018-2022": 836.83,
+      "growth (%)": 34.47,
+      "cagr_5yr (%)": 6.1
+    },
+    "Generic Prime Mover Node (13/14, 13/16)": {
+      "total_2000_2022": 1295.0,
+      "share_total (%)": 21.13,
+      "families 2013-2017": 416.0,
+      "families 2018-2022": 731.0,
+      "growth (%)": 75.72,
+      "cagr_5yr (%)": 11.93
+    },
+    "Floating Oscillating Bodies (13/20)": {
+      "total_2000_2022": 937.92,
+      "share_total (%)": 15.3,
+      "families 2013-2017": 234.58,
+      "families 2018-2022": 390.0,
+      "growth (%)": 66.25,
+      "cagr_5yr (%)": 10.7
+    },
+    "Direct Flow (13/22)": {
+      "total_2000_2022": 693.58,
+      "share_total (%)": 11.32,
+      "families 2013-2017": 179.25,
+      "families 2018-2022": 334.5,
+      "growth (%)": 86.61,
+      "cagr_5yr (%)": 13.29
+    },
+    "OWC (13/142, 13/24)": {
+      "total_2000_2022": 521.75,
+      "share_total (%)": 8.51,
+      "families 2013-2017": 107.17,
+      "families 2018-2022": 200.33,
+      "growth (%)": 86.94,
+      "cagr_5yr (%)": 13.33
+    },
+    "Overtopping (13/144-147)": {
+      "total_2000_2022": 109.33,
+      "share_total (%)": 1.78,
+      "families 2013-2017": 29.83,
+      "families 2018-2022": 32.83,
+      "growth (%)": 10.06,
+      "cagr_5yr (%)": 1.93
+    },
+    "Hydrostatic Pressure (13/148)": {
+      "total_2000_2022": 80.42,
+      "share_total (%)": 1.31,
+      "families 2013-2017": 15.83,
+      "families 2018-2022": 20.5,
+      "growth (%)": 29.47,
+      "cagr_5yr (%)": 5.3
+    }
+  },
+  "subfields_2b_intl": {
+    "Constrained Oscillating Bodies (13/18)": {
+      "total_2000_2022": 1165.17,
+      "share_total (%)": 49.69,
+      "families 2013-2017": 273.5,
+      "families 2018-2022": 234.17,
+      "growth (%)": -14.38,
+      "cagr_5yr (%)": -3.06
+    },
+    "Floating Oscillating Bodies (13/20)": {
+      "total_2000_2022": 451.25,
+      "share_total (%)": 19.24,
+      "families 2013-2017": 109.75,
+      "families 2018-2022": 108.0,
+      "growth (%)": -1.59,
+      "cagr_5yr (%)": -0.32
+    },
+    "OWC (13/142, 13/24)": {
+      "total_2000_2022": 213.75,
+      "share_total (%)": 9.12,
+      "families 2013-2017": 41.83,
+      "families 2018-2022": 47.17,
+      "growth (%)": 12.75,
+      "cagr_5yr (%)": 2.43
+    },
+    "Direct Flow (13/22)": {
+      "total_2000_2022": 209.75,
+      "share_total (%)": 8.94,
+      "families 2013-2017": 63.58,
+      "families 2018-2022": 56.83,
+      "growth (%)": -10.62,
+      "cagr_5yr (%)": -2.22
+    },
+    "Generic Prime Mover Node (13/14, 13/16)": {
+      "total_2000_2022": 178.0,
+      "share_total (%)": 7.59,
+      "families 2013-2017": 65.0,
+      "families 2018-2022": 55.0,
+      "growth (%)": -15.38,
+      "cagr_5yr (%)": -3.29
+    },
+    "Overtopping (13/144-147)": {
+      "total_2000_2022": 71.17,
+      "share_total (%)": 3.03,
+      "families 2013-2017": 17.5,
+      "families 2018-2022": 20.67,
+      "growth (%)": 18.1,
+      "cagr_5yr (%)": 3.38
+    },
+    "Hydrostatic Pressure (13/148)": {
+      "total_2000_2022": 55.92,
+      "share_total (%)": 2.38,
+      "families 2013-2017": 9.83,
+      "families 2018-2022": 12.17,
+      "growth (%)": 23.73,
+      "cagr_5yr (%)": 4.35
+    }
+  },
+  "top15_saipem_candidates": [
+    {
+      "applicant": "INGINE",
+      "type": "firm",
+      "subtype": "startup",
+      "is_startup": true,
+      "country": "KR",
+      "families": 33,
+      "families_2010_2022": 33,
+      "families_since_2015": 28,
+      "intl_families": 21,
+      "cn_only_families": 0,
+      "first_year": 2012,
+      "last_year": 2022,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 2012,
+      "status": "incumbent"
+    },
+    {
+      "applicant": "SAMSUNG HEAVY INDUSTRIES",
+      "type": "firm",
+      "subtype": "established_firm",
+      "is_startup": false,
+      "country": "KR",
+      "families": 38,
+      "families_2010_2022": 33,
+      "families_since_2015": 12,
+      "intl_families": 2,
+      "cn_only_families": 0,
+      "first_year": 2008,
+      "last_year": 2022,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 1980,
+      "status": "incumbent"
+    },
+    {
+      "applicant": "LONE GULL HOLDINGS",
+      "type": "firm",
+      "subtype": "startup",
+      "is_startup": true,
+      "country": "US",
+      "families": 29,
+      "families_2010_2022": 26,
+      "families_since_2015": 26,
+      "intl_families": 23,
+      "cn_only_families": 0,
+      "first_year": 2008,
+      "last_year": 2022,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 2008,
+      "status": "incumbent"
+    },
+    {
+      "applicant": "OSCILLA POWER",
+      "type": "firm",
+      "subtype": "startup",
+      "is_startup": true,
+      "country": "US",
+      "families": 27,
+      "families_2010_2022": 25,
+      "families_since_2015": 11,
+      "intl_families": 27,
+      "cn_only_families": 0,
+      "first_year": 2008,
+      "last_year": 2021,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 2008,
+      "status": "incumbent"
+    },
+    {
+      "applicant": "AW ENERGY",
+      "type": "firm",
+      "subtype": "established_firm",
+      "is_startup": false,
+      "country": "FI",
+      "families": 30,
+      "families_2010_2022": 25,
+      "families_since_2015": 13,
+      "intl_families": 25,
+      "cn_only_families": 0,
+      "first_year": 2001,
+      "last_year": 2022,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 2001,
+      "status": "incumbent"
+    },
+    {
+      "applicant": "JINGMEN CITY BAISI MACHINERY TECHNOLOGY",
+      "type": "firm",
+      "subtype": "startup",
+      "is_startup": true,
+      "country": "CN",
+      "families": 24,
+      "families_2010_2022": 24,
+      "families_since_2015": 24,
+      "intl_families": 2,
+      "cn_only_families": 22,
+      "first_year": 2020,
+      "last_year": 2020,
+      "cn_only_share (%)": 91.7,
+      "first_patent_ever": 2019,
+      "status": "entrant"
+    },
+    {
+      "applicant": "JINGMEN SI AN MACHINERY EQUIPMENT",
+      "type": "firm",
+      "subtype": "startup",
+      "is_startup": true,
+      "country": "CN",
+      "families": 20,
+      "families_2010_2022": 20,
+      "families_since_2015": 20,
+      "intl_families": 2,
+      "cn_only_families": 18,
+      "first_year": 2020,
+      "last_year": 2020,
+      "cn_only_share (%)": 90.0,
+      "first_patent_ever": 2018,
+      "status": "entrant"
+    },
+    {
+      "applicant": "OCEAN HARVESTING TECHNOLOGIES",
+      "type": "firm",
+      "subtype": "startup",
+      "is_startup": true,
+      "country": "SE",
+      "families": 14,
+      "families_2010_2022": 13,
+      "families_since_2015": 9,
+      "intl_families": 14,
+      "cn_only_families": 0,
+      "first_year": 2008,
+      "last_year": 2022,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 2008,
+      "status": "incumbent"
+    },
+    {
+      "applicant": "MARINE POWER SYSTEMS",
+      "type": "firm",
+      "subtype": "startup",
+      "is_startup": true,
+      "country": "GB",
+      "families": 14,
+      "families_2010_2022": 13,
+      "families_since_2015": 11,
+      "intl_families": 11,
+      "cn_only_families": 0,
+      "first_year": 2008,
+      "last_year": 2021,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 2008,
+      "status": "incumbent"
+    },
+    {
+      "applicant": "OCEAN POWER TECHNOLOGIES",
+      "type": "firm",
+      "subtype": "established_firm",
+      "is_startup": false,
+      "country": "US",
+      "families": 43,
+      "families_2010_2022": 12,
+      "families_since_2015": 3,
+      "intl_families": 42,
+      "cn_only_families": 0,
+      "first_year": 2000,
+      "last_year": 2020,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 1995,
+      "status": "incumbent"
+    },
+    {
+      "applicant": "CARNEGIE CLEAN ENERGY",
+      "type": "firm",
+      "subtype": "established_firm",
+      "is_startup": false,
+      "country": "AU",
+      "families": 19,
+      "families_2010_2022": 11,
+      "families_since_2015": 1,
+      "intl_families": 10,
+      "cn_only_families": 0,
+      "first_year": 2005,
+      "last_year": 2022,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 1996,
+      "status": "incumbent"
+    },
+    {
+      "applicant": "KOREA ELECTRIC POWER",
+      "type": "firm",
+      "subtype": "established_firm",
+      "is_startup": false,
+      "country": "KR",
+      "families": 13,
+      "families_2010_2022": 11,
+      "families_since_2015": 2,
+      "intl_families": 2,
+      "cn_only_families": 0,
+      "first_year": 2009,
+      "last_year": 2020,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 1986,
+      "status": "incumbent"
+    },
+    {
+      "applicant": "SEABASED",
+      "type": "firm",
+      "subtype": "established_firm",
+      "is_startup": false,
+      "country": "SE",
+      "families": 33,
+      "families_2010_2022": 9,
+      "families_since_2015": 2,
+      "intl_families": 19,
+      "cn_only_families": 0,
+      "first_year": 2002,
+      "last_year": 2020,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 2002,
+      "status": "incumbent"
+    },
+    {
+      "applicant": "ROHRER TECHNOLOGIES",
+      "type": "firm",
+      "subtype": "established_firm",
+      "is_startup": false,
+      "country": "US",
+      "families": 12,
+      "families_2010_2022": 9,
+      "families_since_2015": 3,
+      "intl_families": 12,
+      "cn_only_families": 0,
+      "first_year": 2009,
+      "last_year": 2020,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 2002,
+      "status": "incumbent"
+    },
+    {
+      "applicant": "HAVKRAFT",
+      "type": "firm",
+      "subtype": "startup",
+      "is_startup": true,
+      "country": "NO",
+      "families": 8,
+      "families_2010_2022": 8,
+      "families_since_2015": 1,
+      "intl_families": 4,
+      "cn_only_families": 0,
+      "first_year": 2010,
+      "last_year": 2021,
+      "cn_only_share (%)": 0.0,
+      "first_patent_ever": 2010,
+      "status": "incumbent"
+    }
+  ]
+}

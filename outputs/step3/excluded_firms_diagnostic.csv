@@ -1,0 +1,5 @@
+applicant,families_window,cn_only_share,first_year,last_year,mature_families,exclusion_reason
+JINGMEN CITY BAISI MACHINERY TECHNOLOGY,24,0.9166666666666666,2020,2020,0,CN domestic outlier (91.7% > 80%); 0 mature families <= 2019 (active 2020-2020)
+JINGMEN SI AN MACHINERY EQUIPMENT,20,0.9,2020,2020,0,CN domestic outlier (90.0% > 80%); 0 mature families <= 2019 (active 2020-2020)
+HYUNDAI MOTOR,6,0.0,2021,2022,0,0 mature families <= 2019 (active 2021-2022)
+KIA MOTORS,6,0.0,2021,2022,0,0 mature families <= 2019 (active 2021-2022)

@@ -1,31 +1,27 @@
-applicant,type,country,families,families since 2015,first year in the sector,last year in the sector,first patent ever,status
-JINGMEN CHUANGJIA MACHINERY TECHNOLOGY,firm,CN,53.0,53,2016.0,2020.0,2016,entrant
-OCEAN POWER TECHNOLOGIES,firm,US,43.0,3,2000.0,2020.0,1995,incumbent
-SAMSUNG HEAVY INDUSTRIES,firm,KR,38.0,12,2008.0,2022.0,1977,incumbent
-INGINE,firm,KR,33.0,28,2012.0,2022.0,2012,incumbent
-AW ENERGY,firm,FI,28.0,12,2001.0,2022.0,2001,incumbent
-OSCILLA POWER,firm,US,26.0,10,2008.0,2021.0,2008,incumbent
-JINGMEN CITY BAISI MACHINERY TECHNOLOGY,firm,CN,24.0,24,2020.0,2020.0,2019,entrant
-JINGMEN SI AN MACHINERY EQUIPMENT,firm,CN,20.0,20,2020.0,2020.0,2018,entrant
-LONE GULL HOLDINGS,firm,US,18.0,15,2008.0,2022.0,2008,incumbent
-CHANGQI FUJIAN ENERGY TECHNOLOGY,firm,CN,18.0,18,2020.0,2021.0,2020,entrant
-SGCC STATE GRID CORPORATION OF CHINA,firm,CN,18.0,12,2012.0,2021.0,2003,incumbent
-OCEAN HARVESTING TECHNOLOGIES,firm,SE,14.0,9,2008.0,2022.0,2008,incumbent
-KOREA ELECTRIC POWER,firm,KR,13.0,2,2009.0,2020.0,1986,incumbent
-ROHRER TECHNOLOGIES,firm,US,12.0,3,2009.0,2020.0,2002,incumbent
-MARINE POWER SYSTEMS,firm,GB,12.0,9,2008.0,2021.0,2008,incumbent
-NATIONAL TECHNOLOGY ENGINEERING SOLUTIONS OF SANDIA,firm,US,11.0,11,2016.0,2022.0,2001,entrant
-HUANENG CLEAN ENERGY RESEARCH INSTITUTE,firm,CN,11.0,11,2015.0,2022.0,2011,entrant
-DAEWOO SHIPBUILDING MARINE ENGINEERING,firm,KR,9.0,1,2007.0,2018.0,1984,incumbent
-HANGZHOU JULANG ENERGY TECHNOLOGY,firm,CN,8.0,8,2019.0,2020.0,2019,entrant
-HAVKRAFT,firm,NO,8.0,1,2010.0,2021.0,2010,incumbent
-SOUNDPOWER,firm,JP,8.0,7,2012.0,2021.0,2008,incumbent
-DEHLSEN ASSOCIATES,firm,US,7.0,4,2009.0,2021.0,1998,incumbent
-MING YANG SMART ENERGY GROUP,firm,CN,7.0,7,2019.0,2021.0,2015,entrant
-GUANGDONG POWER GRID,firm,CN,7.0,7,2018.0,2022.0,1998,entrant
-IHI ISHIKAWAJIMA HARIMA HEAVY INDUSTRIES,firm,JP,7.0,1,2000.0,2022.0,1960,incumbent
-HITACHI ZOSEN,firm,JP,7.0,1,2012.0,2018.0,1952,incumbent
-COLUMBIA POWER TECHNOLOGIES,firm,US,6.0,2,2010.0,2022.0,2009,incumbent
-HYUNDAI MOTOR,firm,KR,6.0,6,2021.0,2022.0,1973,entrant
-MURTECH,firm,US,6.0,3,2012.0,2018.0,2010,incumbent
-ATARGIS ENERGY,firm,US,6.0,2,2006.0,2021.0,2006,incumbent
+applicant,type,subtype,is_startup,country,families,families_2010_2022,families_since_2015,intl_families,cn_only_families,first_year,last_year,cn_only_share (%),first_patent_ever,status
+INGINE,firm,startup,True,KR,33,33,28,21,0,2012,2022,0.0,2012,incumbent
+SAMSUNG HEAVY INDUSTRIES,firm,established_firm,False,KR,38,33,12,2,0,2008,2022,0.0,1980,incumbent
+LONE GULL HOLDINGS,firm,startup,True,US,29,26,26,23,0,2008,2022,0.0,2008,incumbent
+OSCILLA POWER,firm,startup,True,US,27,25,11,27,0,2008,2021,0.0,2008,incumbent
+AW ENERGY,firm,established_firm,False,FI,30,25,13,25,0,2001,2022,0.0,2001,incumbent
+JINGMEN CITY BAISI MACHINERY TECHNOLOGY,firm,startup,True,CN,24,24,24,2,22,2020,2020,91.7,2019,entrant
+JINGMEN SI AN MACHINERY EQUIPMENT,firm,startup,True,CN,20,20,20,2,18,2020,2020,90.0,2018,entrant
+OCEAN HARVESTING TECHNOLOGIES,firm,startup,True,SE,14,13,9,14,0,2008,2022,0.0,2008,incumbent
+MARINE POWER SYSTEMS,firm,startup,True,GB,14,13,11,11,0,2008,2021,0.0,2008,incumbent
+OCEAN POWER TECHNOLOGIES,firm,established_firm,False,US,43,12,3,42,0,2000,2020,0.0,1995,incumbent
+CARNEGIE CLEAN ENERGY,firm,established_firm,False,AU,19,11,1,10,0,2005,2022,0.0,1996,incumbent
+KOREA ELECTRIC POWER,firm,established_firm,False,KR,13,11,2,2,0,2009,2020,0.0,1986,incumbent
+SEABASED,firm,established_firm,False,SE,33,9,2,19,0,2002,2020,0.0,2002,incumbent
+ROHRER TECHNOLOGIES,firm,established_firm,False,US,12,9,3,12,0,2009,2020,0.0,2002,incumbent
+HAVKRAFT,firm,startup,True,NO,8,8,1,4,0,2010,2021,0.0,2010,incumbent
+SOUNDPOWER,firm,established_firm,False,JP,8,8,7,2,0,2012,2021,0.0,2008,incumbent
+DEHLSEN ASSOCIATES,firm,established_firm,False,US,8,7,5,8,0,2009,2021,0.0,1998,incumbent
+HYUNDAI MOTOR,firm,established_firm,False,KR,6,6,6,6,0,2021,2022,0.0,1973,entrant
+KIA MOTORS,firm,established_firm,False,KR,6,6,6,6,0,2021,2022,0.0,1979,entrant
+MURTECH,firm,startup,True,US,6,6,3,6,0,2012,2018,0.0,2010,incumbent
+COLUMBIA POWER TECHNOLOGIES,firm,startup,True,US,7,6,2,6,0,2009,2022,0.0,2009,incumbent
+ATARGIS ENERGY,firm,startup,True,US,6,5,2,6,0,2006,2021,0.0,2006,incumbent
+WAVEPISTON,firm,startup,True,DK,6,5,4,5,0,2008,2022,0.0,2008,incumbent
+BOMBORA WAVE POWER,firm,startup,True,GB,5,5,4,5,0,2012,2020,0.0,2012,incumbent
+KAWASAKI HEAVY IND,firm,established_firm,False,JP,5,5,4,4,0,2013,2018,0.0,1954,incumbent
+ZHONGSHAN FANTASY MODEL DESIGN,firm,startup,True,CN,6,5,2,4,2,2008,2021,33.3,2008,incumbent
