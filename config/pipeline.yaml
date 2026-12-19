@@ -16,16 +16,16 @@ steps:
     config_names: [SECTOR_FILE, MIN_FAMILIES]
   step4:
     notebook: notebooks/step4_future_score.ipynb
-    reads: [sector_file, outputs/step2/applicant_links.csv, outputs/step3/present_scores.csv]
-    writes: [outputs/step4/future_scores.csv, outputs/step4/top_newest_families.csv]
-    config_names: [SECTOR_FILE, RATIO_CAP]
+    reads: [sector_file, outputs/step2/applicant_links.csv, outputs/step3/present_scores.csv, outputs/step3/excluded_firms_diagnostic.csv]
+    writes: [outputs/step4/future_scores.csv, outputs/step4/top_newest_families.csv, outputs/step4/future_robustness.csv, outputs/step4/entrants_watchlist.csv]
+    config_names: [SECTOR_FILE, MIN_NEWEST]
   step5:
     notebook: notebooks/step5_magic_quadrant.ipynb
-    reads: [outputs/step3/present_scores.csv, outputs/step4/future_scores.csv]
-    writes: [outputs/step5/quadrant.csv, outputs/step5/shortlist.csv, outputs/step5/quadrant_sensitivity.csv, outputs/step5/quadrant.png]
+    reads: [outputs/step3/present_scores.csv, outputs/step4/future_scores.csv, outputs/step4/future_robustness.csv]
+    writes: [outputs/step5/quadrant.csv, outputs/step5/shortlist.csv, outputs/step5/quadrant_sensitivity.csv, outputs/step5/watchlist_summary.csv]
     config_names: [SPLIT, MIN_NEWEST, PRESENT_IMPUTED_MAX, BULK_MIN_FAMILIES, LARGE_PATTERN]
   step6:
     notebook: notebooks/step6_recommendation.ipynb
     reads: [sector_file, outputs/step2/applicant_links.csv, outputs/step3/present_scores.csv, outputs/step4/future_scores.csv, outputs/step4/top_newest_families.csv, outputs/step5/quadrant.csv]
-    writes: [outputs/step6/candidate_profiles.csv, outputs/step6/vrio_evidence.csv, outputs/step6/risks.csv, outputs/step6/segments.csv, outputs/step6/saipem_domains.csv]
-    config_names: [SECTOR_FILE, PICK, SIM_MIN]
+    writes: [outputs/step6/shortlist_comparison.csv, outputs/step6/vrio_evidence.csv, outputs/step6/risks_and_mitigations.csv, outputs/step6/deal_modes_matrix.csv, outputs/step6/closing_loop_summary.csv, outputs/step6/customer_value_patents.csv]
+    config_names: [CLIENT, PICK]

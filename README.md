@@ -14,20 +14,20 @@ The pipeline of the Project Work, as notebooks to run in order inside EPO TIP (P
 | 1 | (sector definition: `data/`, write-ups in `docs/step1_*.md`, figures in `outputs/step1/`) | What is the sector and how big is it? | `data/wave_energy_families_final.csv` (9,170 families) |
 | 2 | `notebooks/step2_competitive_landscape.ipynb` | Who files in the sector? Names harmonised against a gold standard; entity types, concentration, entry and exit, subfields | `outputs/step2/applicant_links.csv`, `players_to_score.csv` |
 | 3 | `notebooks/step3_present_score.ipynb` | How strong is each firm today? Volume, influence, success, globalization; robustness | `outputs/step3/present_scores.csv` |
-| 4 | `notebooks/step4_future_score.ipynb` | How strong will it be tomorrow? Family-level model, SHAP, firm aggregation, rule-based score, backtest | `outputs/step4/future_scores.csv` |
+| 4 | `notebooks/step4_future_score.ipynb` | How strong will it be tomorrow? Family-level model, SHAP, firm aggregation, rule-based score, backtest | `outputs/step4/future_scores.csv`, `future_robustness.csv` |
 | 5 | `notebooks/step5_magic_quadrant.ipynb` | Leader, Challenger, Visionary or Niche player, reliability checks, size rule, shortlist | `outputs/step5/quadrant.csv`, `shortlist.csv` |
-| 6 | `notebooks/step6_recommendation.ipynb` | Which firm fits Saipem's gap, why it holds an advantage (VRIO), which move and which risks | `outputs/step6/candidate_profiles.csv`, `vrio_evidence.csv`, `risks.csv` |
+| 6 | `notebooks/step6_recommendation.ipynb` | Which firm fits Saipem's gap, why it holds an advantage (VRIO), which move and which risks | `outputs/step6/shortlist_comparison.csv`, `vrio_evidence.csv`, `risks_and_mitigations.csv`, `deal_modes_matrix.csv` |
 
-`docs/` holds the technical write-ups of Steps 1 to 3 and the recommendation brief.
+`docs/` holds the technical write-ups of Steps 1 to 6 and the recommendation brief (`step6_recommendation_brief.md`, v3).
 
-**Status of the outputs.** `outputs/step2` and `outputs/step3` are the certified runs on the final 9,170-family list. `outputs/step4` to `outputs/step6` are written when the notebooks are run (they were rebuilt after Steps 2-3 were certified; see `outputs/README.md`).
+**Status of the outputs.** `outputs/step2` to `outputs/step6` are the certified runs on PATSTAT, on the final 9,170-family list (see `outputs/README.md`). The Step 4-6 notebooks are the team's runs; our earlier rebuild of Steps 4-6 (tutorial design, inventor experience, risk table) is kept in `notebooks/archive_ours/` and was not run on PATSTAT.
 
 ## How to run
 
 1. Open the repository in TIP. The sector list `data/wave_energy_families_final.csv` and the gold standard are already in `data/`; see `data/README.md`.
 2. Run the notebooks in the order 2, 3, 4, 5, 6. Each one prints a summary at the end. Paths are relative to the repository root (the first cell of each notebook switches to it); `outputs/stepN/` is created if missing.
 3. Re-run everything from Step 2 if the family list or the name harmonisation changes: the later steps depend on `applicant_links.csv`.
-4. Step 5 reads only the two score files and runs anywhere. Step 6 needs PATSTAT for Saipem's own portfolio and the inventors.
+4. Step 5 reads only the score files and runs anywhere. Steps 4 and 6 need PATSTAT.
 
 Local checks (no PATSTAT needed): `pip install -r requirements.txt && pytest`.
 
